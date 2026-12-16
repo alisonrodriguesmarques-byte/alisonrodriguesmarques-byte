@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050816"/><stop offset=".52" stop-color="#10152f"/><stop offset="1" stop-color="#180b2d"/></linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00e5ff"/><stop offset=".52" stop-color="#7565ff"/><stop offset="1" stop-color="#ff3bd4"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#38dfff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="360" fill="url(#bg)"/>
+<rect width="1200" height="360" fill="url(#grid)"/>
+<path d="M0 275 L110 210 170 250 260 160 340 230 420 175 520 255 620 190 720 248 820 165 930 245 1030 185 1200 270V360H0Z" fill="#080d20" stroke="#00dfff" stroke-opacity=".35"/>
+<g fill="#111b3b" stroke="#14dfff" stroke-opacity=".65" stroke-width="2">
+<path d="M35 260V155h70v105M125 260V110h58v150M205 260V175h90v85M910 260V135h65v125M990 260V95h80v165M1085 260V155h78v105"/>
+</g>
+<g fill="#00e5ff" opacity=".65">
+<path d="M52 175h8v12h-8zm18 0h8v12h-8zm-18 25h8v12h-8zm90-55h7v11h-7zm18 0h7v11h-7zm-18 24h7v11h-7zm-18 24h7v11h-7zm780-15h8v12h-8zm18 0h8v12h-8zm0 25h8v12h-8zm95-50h8v12h-8zm20 0h8v12h-8zm-20 24h8v12h-8z"/>
+</g>
+<g fill="none" stroke="url(#neon)" stroke-width="2.5" filter="url(#glow)">
+<path d="M0 65H190l25 25h110M1200 70h-150l-25 25H910"/>
+<path d="M0 305h170l22-22h115M1200 300h-175l-25-22H900"/>
+<path d="M65 0v50l25 25M1135 0v45l-25 25"/>
+</g>
+<g fill="#d8faff" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+<text x="600" y="150" font-size="48" font-weight="800" letter-spacing="4" filter="url(#glow)">ALISON RODRIGUES</text>
+<text x="600" y="194" font-size="20" fill="#a9c8ff" letter-spacing="3">BACKEND DEVELOPER • NODE.JS • JAVA • SQL</text>
+<text x="600" y="235" font-size="13" fill="#6cecff" letter-spacing="5">BUILDING • LEARNING • EVOLVING</text>
+</g>
+<path d="M355 260H845" stroke="url(#neon)" stroke-width="2" filter="url(#glow)"/>
+<circle cx="355" cy="260" r="4" fill="#00e5ff"/><circle cx="845" cy="260" r="4" fill="#ff3bd4"/>
+</svg>
