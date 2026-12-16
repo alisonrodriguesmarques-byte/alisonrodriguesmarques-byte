@@ -10,6 +10,7 @@ Construindo soluções web com foco em organização, experiência do usuário e
 
 [![GitHub](https://img.shields.io/badge/GitHub-alisonrodriguesmarques--byte-181717?style=for-the-badge&logo=github)](https://github.com/alisonrodriguesmarques-byte)
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Acessar-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alisonrodriguesmarques-byte.github.io)
+[![DIO](https://img.shields.io/badge/DIO-Perfil-6C35D4?style=for-the-badge)](https://web.dio.me/users/alisonrodrigues_marques)
 
 </div>
 
@@ -29,11 +30,16 @@ Atualmente, estou aprofundando meus conhecimentos em desenvolvimento backend, AP
 |---|---|
 | Front-end | HTML5, CSS3, JavaScript |
 | Back-end | Node.js, TypeScript, APIs REST |
-| Banco de dados | SQLite, fundamentos de modelagem e arquitetura de bancos de dados |
+| Banco de dados | SQL, SQLite, modelagem e arquitetura de bancos de dados |
+| Inteligência Artificial | Fundamentos de IA e uso de ferramentas como ChatGPT |
 | Ferramentas | Git, GitHub, Visual Studio Code |
 | Desenvolvimento | Modularização, lógica de programação, organização de projetos |
 | Métodos de trabalho | Scrum e Kanban |
 | Design | Fundamentos de UX/UI |
+
+### Habilidades registradas na DIO
+
+Node.js • Lógica de Programação • Inteligência Artificial (IA) • SQL • TypeScript • ChatGPT • API
 
 ## Projetos em destaque
 
@@ -72,7 +78,7 @@ Projetos acadêmicos voltados à construção de soluções web e à organizaç�
 
 ## Aprendizados e conquistas — DIO
 
-Meu perfil na Digital Innovation One apresenta atividades e conquistas relacionadas aos seguintes conteúdos:
+Na Digital Innovation One, meu perfil registra atividades e conquistas relacionadas a:
 
 - Prompts Assertivos para ChatGPT.
 - Atalho Secreto — Conquiste sua próxima vaga nas maiores Empresas de Tecnologia.
@@ -83,7 +89,9 @@ Meu perfil na Digital Innovation One apresenta atividades e conquistas relaciona
 - Modelagem de Dados para Banco de Dados.
 - Sistemas de Gerenciamento de Banco de Dados.
 
-**Observação:** os itens acima foram transcritos da área de habilidades/conquistas visível no print do perfil. Eles não foram apresentados como certificados formais, pois a imagem não mostra links de validação, cargas horárias ou certificados individuais.
+**Perfil DIO:** [Acessar minhas habilidades e conquistas](https://web.dio.me/users/alisonrodrigues_marques?tab=skills&page=1) • [Consultar certificados](https://web.dio.me/certificates)
+
+*As habilidades acima foram identificadas na área de habilidades do perfil. A lista de certificados formais será detalhada após conferência dos certificados individuais.*
 
 ## Atualmente estudando
 
@@ -96,6 +104,7 @@ Meu perfil na Digital Innovation One apresenta atividades e conquistas relaciona
 
 - **GitHub:** [github.com/alisonrodriguesmarques-byte](https://github.com/alisonrodriguesmarques-byte)
 - **Portfólio:** [alisonrodriguesmarques-byte.github.io](https://alisonrodriguesmarques-byte.github.io)
+- **DIO:** [Perfil na Digital Innovation One](https://web.dio.me/users/alisonrodrigues_marques)
 
 ---
 
