@@ -6,6 +6,10 @@
 
 <br/>
 
+<img src="assets/Desenvolvedor%20Neon%20na%20Madrugada.png" width="100%" alt="Ilustração do ambiente de desenvolvimento de Alison Rodrigues, com o projeto Sentinela e tecnologias Web"/>
+
+<br/>
+
 <a href="https://github.com/alisonrodriguesmarques-byte?tab=repositories"><img src="https://img.shields.io/badge/REPOSIT%C3%93RIOS-EXPLORAR-0b1224?style=for-the-badge&logo=github&logoColor=22d3ee&labelColor=111827" alt="Repositórios"/></a>
 <a href="https://web.dio.me/users/alisonrodrigues_marques?tab=skills&page=1"><img src="https://img.shields.io/badge/DIO-PERFIL-111827?style=for-the-badge&logo=google-scholar&logoColor=c084fc" alt="Perfil DIO"/></a>
 <a href="https://web.dio.me/certificates"><img src="https://img.shields.io/badge/CERTIFICADOS-VER-111827?style=for-the-badge&logo=readthedocs&logoColor=22d3ee" alt="Certificados"/></a>
