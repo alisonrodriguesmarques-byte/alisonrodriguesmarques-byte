@@ -76,22 +76,111 @@ Projetos acadêmicos voltados à construção de soluções web e à organizaç�
 
 [AutoHub](https://github.com/alisonrodriguesmarques-byte/AutoHub) • [Sentinela](https://github.com/alisonrodriguesmarques-byte/sentinela)
 
-## Aprendizados e conquistas — DIO
+## Certificados e formações — DIO
 
-Na Digital Innovation One, meu perfil registra atividades e conquistas relacionadas a:
+Catálogo organizado a partir dos arquivos PDF enviados. Os títulos e cargas horárias abaixo foram lidos dos certificados. A coleção contém 82 arquivos, sendo 1 cópia duplicada do mesmo PDF.
 
-- Prompts Assertivos para ChatGPT.
-- Atalho Secreto — Conquiste sua próxima vaga nas maiores Empresas de Tecnologia.
-- Modelo de Entidade-Relacionamento com Banco de Dados.
-- Fundamentos de Modelagem e Projeto de Banco de Dados.
-- Materiais complementares — Fundamentos de Banco de Dados.
-- Arquitetura de Banco de Dados.
-- Modelagem de Dados para Banco de Dados.
-- Sistemas de Gerenciamento de Banco de Dados.
+### Bootcamps e formações
 
-**Perfil DIO:** [Acessar minhas habilidades e conquistas](https://web.dio.me/users/alisonrodrigues_marques?tab=skills&page=1) • [Consultar certificados](https://web.dio.me/certificates)
+- **Jornada Para o Futuro — Node.js** — 40 horas.
+- **Formação Lógica de Programação** — 41 horas.
 
-*As habilidades acima foram identificadas na área de habilidades do perfil. A lista de certificados formais será detalhada após conferência dos certificados individuais.*
+### Node.js, APIs e desenvolvimento backend
+
+- Modularização de Projetos Node.js com CommonJS — 2 horas.
+- Gerenciando Pacotes no Node.js com NPM — 5 horas.
+- Node Modules — 7 horas.
+- Fundamentos Node.js — 6 horas.
+- Criando APIs com Node.js — 9 horas.
+- Typescript para Devs Node.js — 4 horas.
+- Introdução ao desenvolvimento de API — 1 hora.
+- Como configurar TypeScript em Projetos Node.js — 1 hora.
+- Introdução a TypeScript e Supersets — 1 hora.
+- Inicializando Projetos Node.js — 1 hora.
+- Bem-Vindo ao Mundo do Node.js — 1 hora.
+- Instalando Ambiente de Desenvolvimento Node.js — 1 hora.
+- Introdução ao Node.js — 1 hora.
+- NPM Scripts em Node.js — 1 hora.
+- Gerenciando Pacotes com Node — 1 hora.
+- Modularização com ECMAScript Modules — 3 horas.
+- Criando uma Minimal API da Fórmula 1 com Node.js e Fastify — 1 hora.
+- Recriando a API da Champions League com Node.js e Express — 5 horas.
+- Gerenciador de Podcasts — API NodeJS com TypeScript e HTTP Module — 2 horas.
+
+### Banco de dados e SQL
+
+- Fundamentos de Banco de Dados — 10 horas.
+- Fundamentos de Modelagem e Projeto de Banco de Dados — 3 horas.
+- Modelo de Entidade-Relacionamento com Banco de Dados — 2 horas.
+- Arquitetura de Banco de Dados — 2 horas.
+- Modelagem de Dados para Banco de Dados — 2 horas.
+- Sistemas de Gerenciamento de Banco de Dados — 2 horas.
+- Materiais Complementares — Fundamentos de Banco de Dados — 1 hora.
+- Introdução a Banco de Dados — 3 horas.
+
+### Lógica de programação e fundamentos
+
+- Aperte Start com Lógica de Programação — 1 hora.
+- Introdução aos Conceitos Básicos em Lógica de Programação — 1 hora.
+- Bem-Vindo à Sua Jornada de Lógica de Programação — 2 horas.
+- Introdução à Lógica de Programação — 7 horas.
+- Entendendo Algoritmos e Fluxogramas — 1 hora.
+- Entendendo Operadores e Expressões — 1 hora.
+- Introdução às Estruturas de Controle — 1 hora.
+- Trabalhando com Operadores Aritméticos — 1 hora.
+- Trabalhando com Operadores de Comparação — 1 hora.
+- Trabalhando com Operadores Lógicos — 1 hora.
+- Trabalhando com Estruturas Condicionais (if, else if, else) — 1 hora.
+- Trabalhando com Estruturas de Repetição (for, while, do-while) — 1 hora.
+- Explorando Operadores — 6 horas.
+- Dominando Estruturas de Controle — 6 horas.
+- Refinando Sua Técnica com Desafios de Código Básicos em Lógica — 8 horas.
+- Desafios de Código: Aperfeiçoe Sua Lógica e Pensamento Computacional — 1 hora.
+- Criando e Manipulando Vetores e Matrizes — 1 hora.
+- Introdução ao Mundo de Funções — 1 hora.
+- O Que São Funções e Como Criar — 1 hora.
+- Funções com Parâmetros — 1 hora.
+- Funções com Retorno — 1 hora.
+- Trabalhando com Funções — 6 horas.
+- Parabéns Por Dominar Funções — 1 hora.
+- Parabéns Por Dominar os Operadores — 1 hora.
+- Parabéns Por Dominar as Estruturas de Controle — 1 hora.
+- Parabéns Por Dominar as Estruturas de Dados — 1 hora.
+- Parabéns Por Dominar os Conceitos Básicos — 1 hora.
+- Introdução ao Mundo dos Objetos — 1 hora.
+- O Que São Classes e Objetos — 1 hora.
+- Estrutura de Dados JSON — 1 hora.
+- Estruturas de Dados e Objetos — 6 horas.
+- Estrutura de um Software e Seu Ambiente de Desenvolvimento — 1 hora.
+- Materiais Complementares — 1 hora.
+- Avalie a Formação Lógica de Programação — 1 hora.
+
+### Inteligência Artificial
+
+- A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes — 1 hora.
+- O Que São IAs Generativas — 1 hora.
+- Aplicações e Impacto da IA no Mundo Atual — 1 hora.
+- Utilizando Copilotos de Desenvolvimento de Software — 1 hora.
+- Princípios de Desenvolvimento com Inteligência Artificial — 7 horas.
+- Usando IA Como Copiloto para Criar Novas Features no Seu Projeto — 1 hora.
+
+### Projetos práticos
+
+- Calculadora de Partidas Rankeadas — 1 hora.
+- Classificador de Nível de Herói — 1 hora.
+- Criando um Gerador de QR Codes para E-commerces com Node.js — 2 horas.
+- Simulador de Corridas do Mario Kart com Node.js — 2 horas.
+- Carrinho de Compras da Shopee com Node.js — 2 horas.
+- Escrevendo as Classes de Um Jogo — 1 hora.
+
+### Carreira e desenvolvimento profissional
+
+- Atalho Secreto — Conquiste sua próxima Vaga nas maiores Empresas de Tecnologia — 4 horas.
+- Bem-vindo à Experiência do seu Bootcamp Jornada para o Futuro — 1 hora.
+
+**Perfil DIO:** [Acessar habilidades e conquistas](https://web.dio.me/users/alisonrodrigues_marques?tab=skills&page=1) • [Consultar certificados](https://web.dio.me/certificates)
+
+*Os certificados foram agrupados por assunto para facilitar a leitura. Cursos, módulos, projetos e bootcamps permanecem identificados conforme a categoria indicada no próprio documento.*
 
 ## Atualmente estudando
 
