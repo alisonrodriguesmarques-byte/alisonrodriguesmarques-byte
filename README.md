@@ -29,7 +29,7 @@ Atualmente, estou aprofundando meus conhecimentos em desenvolvimento backend, AP
 |---|---|
 | Front-end | HTML5, CSS3, JavaScript |
 | Back-end | Node.js, TypeScript, APIs REST |
-| Banco de dados | SQLite |
+| Banco de dados | SQLite, fundamentos de modelagem e arquitetura de bancos de dados |
 | Ferramentas | Git, GitHub, Visual Studio Code |
 | Desenvolvimento | Modularização, lógica de programação, organização de projetos |
 | Métodos de trabalho | Scrum e Kanban |
@@ -70,13 +70,20 @@ Projetos acadêmicos voltados à construção de soluções web e à organizaç�
 
 [AutoHub](https://github.com/alisonrodriguesmarques-byte/AutoHub) • [Sentinela](https://github.com/alisonrodriguesmarques-byte/sentinela)
 
-## Formação e certificações
+## Aprendizados e conquistas — DIO
 
-### DIO — Digital Innovation One
+Meu perfil na Digital Innovation One apresenta atividades e conquistas relacionadas aos seguintes conteúdos:
 
-Utilizo a plataforma DIO para desenvolver competências técnicas por meio de cursos, formações e projetos práticos.
+- Prompts Assertivos para ChatGPT.
+- Atalho Secreto — Conquiste sua próxima vaga nas maiores Empresas de Tecnologia.
+- Modelo de Entidade-Relacionamento com Banco de Dados.
+- Fundamentos de Modelagem e Projeto de Banco de Dados.
+- Materiais complementares — Fundamentos de Banco de Dados.
+- Arquitetura de Banco de Dados.
+- Modelagem de Dados para Banco de Dados.
+- Sistemas de Gerenciamento de Banco de Dados.
 
-> **Certificados:** seção preparada para adicionar os nomes oficiais das formações, cursos, cargas horárias e links de validação. As credenciais serão incluídas após conferência dos certificados, para manter as informações corretas.
+**Observação:** os itens acima foram transcritos da área de habilidades/conquistas visível no print do perfil. Eles não foram apresentados como certificados formais, pois a imagem não mostra links de validação, cargas horárias ou certificados individuais.
 
 ## Atualmente estudando
 
