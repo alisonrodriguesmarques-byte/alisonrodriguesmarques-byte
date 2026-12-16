@@ -1,84 +1,132 @@
-<!-- Perfil profissional de Alison Rodrigues -->
+<!--
+  ALISON RODRIGUES | CYBERPUNK PROFILE
+  Banner: ./assets/cyberpunk-header.svg
+-->
 
 <div align="center">
+  <img src="./assets/cyberpunk-header.svg" alt="Alison Rodrigues — Backend Developer" width="100%"/>
+  <br/>
 
-# Alison Rodrigues
-
-### Desenvolvedor Web | JavaScript • Node.js • APIs REST
-
-Construindo soluções web com foco em organização, experiência do usuário e aprendizado contínuo.
-
-[![GitHub](https://img.shields.io/badge/GitHub-alisonrodriguesmarques--byte-181717?style=for-the-badge&logo=github)](https://github.com/alisonrodriguesmarques-byte)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Acessar-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alisonrodriguesmarques-byte.github.io)
-[![DIO](https://img.shields.io/badge/DIO-Perfil-6C35D4?style=for-the-badge)](https://web.dio.me/users/alisonrodrigues_marques)
-
+  <a href="https://github.com/alisonrodriguesmarques-byte">
+    <img src="https://img.shields.io/badge/GitHub-Profile-0b1020?style=for-the-badge&logo=github&logoColor=00e5ff&labelColor=10152f" alt="GitHub"/>
+  </a>
+  <a href="https://alisonrodriguesmarques-byte.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-10152f?style=for-the-badge&logo=googlechrome&logoColor=00e5ff" alt="Portfolio"/>
+  </a>
+  <a href="https://web.dio.me/users/alisonrodrigues_marques">
+    <img src="https://img.shields.io/badge/DIO-Certificates-21113f?style=for-the-badge&logo=bookstack&logoColor=ff3bd4" alt="DIO"/>
+  </a>
 </div>
 
 ---
 
-## Sobre mim
+<h2 align="center">▰ SYSTEM PROFILE // SOBRE MIM</h2>
 
-Sou desenvolvedor web em formação, com experiência prática em projetos acadêmicos e pessoais. Tenho trabalhado no desenvolvimento de interfaces, aplicações com JavaScript e soluções de backend com Node.js.
+Sou estudante do ensino médio na área de Tecnologia da Informação, com foco em **desenvolvimento backend**. Tenho desenvolvido projetos acadêmicos e pessoais para praticar lógica de programação, construção de APIs, integração com bancos de dados e desenvolvimento web.
 
-Gosto de transformar ideias em projetos funcionais, buscando escrever código organizado, compreender as regras de negócio e desenvolver soluções que façam sentido para quem utiliza o sistema.
+Gosto de entender como as aplicações funcionam por trás das interfaces: estruturar regras de negócio, organizar código, modelar dados e transformar ideias em soluções funcionais. Atualmente, sigo aprofundando meus conhecimentos em **Java, Node.js, SQL e desenvolvimento de APIs**.
 
-Atualmente, estou aprofundando meus conhecimentos em desenvolvimento backend, APIs, bancos de dados e boas práticas de desenvolvimento.
+> **Objetivo:** evoluir como desenvolvedor backend, consolidando fundamentos e construindo projetos cada vez mais completos.
 
-## Competências técnicas
+<h2 align="center">▰ TECH STACK // TECNOLOGIAS</h2>
 
-| Área | Tecnologias e conhecimentos |
-|---|---|
-| Front-end | HTML5, CSS3, JavaScript |
-| Back-end | Node.js, TypeScript, APIs REST |
-| Banco de dados | SQL, SQLite, modelagem e arquitetura de bancos de dados |
-| Inteligência Artificial | Fundamentos de IA e uso de ferramentas como ChatGPT |
-| Ferramentas | Git, GitHub, Visual Studio Code |
-| Desenvolvimento | Modularização, lógica de programação, organização de projetos |
-| Métodos de trabalho | Scrum e Kanban |
-| Design | Fundamentos de UX/UI |
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,nodejs,ts,sqlite,mysql,git,github,vscode&theme=dark" alt="Tecnologias" />
+</div>
 
-### Habilidades registradas na DIO
+<div align="center">
 
-Node.js • Lógica de Programação • Inteligência Artificial (IA) • SQL • TypeScript • ChatGPT • API
+![Backend](https://img.shields.io/badge/FOCO-Backend-10152f?style=flat-square&labelColor=080b16)
+![APIs](https://img.shields.io/badge/ESTUDO-APIs-10152f?style=flat-square&labelColor=080b16)
+![SQL](https://img.shields.io/badge/ESTUDO-SQL-10152f?style=flat-square&labelColor=080b16)
+![DIO](https://img.shields.io/badge/LEARNING-DIO-21113f?style=flat-square&labelColor=080b16)
 
-## Projetos em destaque
+</div>
 
-### SIPLAN — Móveis Planejados
-Website institucional desenvolvido com HTML, CSS e JavaScript. Projeto com foco em experiência do usuário, apresentação de serviços, portfólio e facilidade de contato.
+**Competências e fundamentos**
+- **Linguagens:** JavaScript, Java e TypeScript.
+- **Backend:** Node.js, APIs e organização de aplicações.
+- **Banco de dados:** SQL, SQLite e fundamentos de modelagem de dados.
+- **Web:** HTML5, CSS3 e JavaScript.
+- **Ferramentas:** Git, GitHub e Visual Studio Code.
+- **Métodos:** fundamentos de Scrum e Kanban.
+- **Outros conhecimentos:** lógica de programação, modularização e fundamentos de UX/UI.
 
-**Tecnologias:** HTML5 • CSS3 • JavaScript • UX/UI
+<h2 align="center">▰ PROJECT DATABASE // PROJETOS EM DESTAQUE</h2>
 
-[Ver repositório](https://github.com/alisonrodriguesmarques-byte/projeto-siplan)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 // SIPLAN — Móveis Planejados</h3>
+      Website institucional com foco na apresentação de serviços, portfólio e facilidade de contato com a empresa.
+      <br/><br/>
+      <strong>Stack:</strong> HTML • CSS • JavaScript • UX/UI
+      <br/>
+      <a href="https://github.com/alisonrodriguesmarques-byte/projeto-siplan">↗ Acessar repositório</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 // Champions League API</h3>
+      Projeto de API para organizar e disponibilizar dados da competição em formato JSON.
+      <br/><br/>
+      <strong>Stack:</strong> Node.js • TypeScript • HTTP
+      <br/>
+      <a href="https://github.com/alisonrodriguesmarques-byte/chanpions-projeto">↗ Acessar repositório</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 // Shopee Cart</h3>
+      Simulador de carrinho de compras executado no terminal, com inclusão de produtos e cálculo de subtotais e total.
+      <br/><br/>
+      <strong>Stack:</strong> JavaScript • Node.js
+      <br/>
+      <a href="https://github.com/alisonrodriguesmarques-byte/shopee-cart">↗ Acessar repositório</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 // QR Code Generator</h3>
+      Aplicação de terminal com geração de QR Codes e organização do código em módulos.
+      <br/><br/>
+      <strong>Stack:</strong> Node.js • JavaScript
+      <br/>
+      <a href="https://github.com/alisonrodriguesmarques-byte/projeto-qrcode">↗ Acessar repositório</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>05 // Quiz & Database</h3>
+      Projeto de aplicação de quiz com persistência de perguntas e alternativas em banco de dados.
+      <br/><br/>
+      <strong>Stack:</strong> JavaScript • Node.js • SQLite
+      <br/>
+      <a href="https://github.com/alisonrodriguesmarques-byte/Quiz">↗ Acessar repositório</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>06 // AutoHub & Sentinela</h3>
+      Projetos acadêmicos de desenvolvimento web, com organização de fluxos e funcionalidades voltadas aos usuários.
+      <br/><br/>
+      <strong>Stack:</strong> Desenvolvimento Web
+      <br/>
+      <a href="https://github.com/alisonrodriguesmarques-byte/AutoHub">AutoHub</a> ·
+      <a href="https://github.com/alisonrodriguesmarques-byte/sentinela">Sentinela</a>
+    </td>
+  </tr>
+</table>
 
-### Champions League API
-API desenvolvida como desafio prático, utilizando Node.js e TypeScript para organizar e disponibilizar dados em formato JSON.
+<h2 align="center">▰ LEARNING ARCHIVE // FORMAÇÃO E CERTIFICADOS</h2>
 
-**Tecnologias:** Node.js • TypeScript • HTTP
+<div align="center">
+  <a href="https://web.dio.me/users/alisonrodrigues_marques?tab=skills&page=1">
+    <img src="https://img.shields.io/badge/DIO-Perfil_de_Habilidades-21113f?style=for-the-badge&logo=bookstack&logoColor=00e5ff" alt="Perfil DIO"/>
+  </a>
+  <a href="https://web.dio.me/certificates">
+    <img src="https://img.shields.io/badge/DIO-Ver_Certificados-21113f?style=for-the-badge&logo=googleclassroom&logoColor=ff3bd4" alt="Certificados DIO"/>
+  </a>
+</div>
 
-[Ver repositório](https://github.com/alisonrodriguesmarques-byte/chanpions-projeto)
+Na DIO, meu perfil apresenta **7 habilidades**, **10 projetos** e **77 conquistas**. Entre as habilidades registradas estão Node.js, Lógica de Programação, Inteligência Artificial, SQL, TypeScript, ChatGPT e API.
 
-### Simulador de Carrinho da Shopee
-Aplicação executada no terminal que simula operações de um carrinho de compras, com inclusão de produtos e cálculo de subtotais e total.
-
-**Tecnologias:** JavaScript • Node.js
-
-[Ver repositório](https://github.com/alisonrodriguesmarques-byte/shopee-cart)
-
-### Projeto QR Code
-Aplicação em Node.js com funcionalidades utilitárias no terminal, incluindo geração de QR Code e organização do código em módulos.
-
-**Tecnologias:** Node.js • JavaScript • Prompt • Chalk
-
-[Ver repositório](https://github.com/alisonrodriguesmarques-byte/projeto-qrcode)
-
-### AutoHub / Sentinela
-Projetos acadêmicos voltados à construção de soluções web e à organização de fluxos e funcionalidades para usuários.
-
-[AutoHub](https://github.com/alisonrodriguesmarques-byte/AutoHub) • [Sentinela](https://github.com/alisonrodriguesmarques-byte/sentinela)
-
-## Certificados e formações — DIO
-
-Catálogo organizado a partir dos arquivos PDF enviados. Os títulos e cargas horárias abaixo foram lidos dos certificados. A coleção contém 82 arquivos, sendo 1 cópia duplicada do mesmo PDF.
+<details>
+  <summary><strong>▸ Abrir catálogo de cursos e certificados identificados nos PDFs</strong></summary>
 
 ### Bootcamps e formações
 
@@ -178,27 +226,35 @@ Catálogo organizado a partir dos arquivos PDF enviados. Os títulos e cargas ho
 - Atalho Secreto — Conquiste sua próxima Vaga nas maiores Empresas de Tecnologia — 4 horas.
 - Bem-vindo à Experiência do seu Bootcamp Jornada para o Futuro — 1 hora.
 
-**Perfil DIO:** [Acessar habilidades e conquistas](https://web.dio.me/users/alisonrodrigues_marques?tab=skills&page=1) • [Consultar certificados](https://web.dio.me/certificates)
 
-*Os certificados foram agrupados por assunto para facilitar a leitura. Cursos, módulos, projetos e bootcamps permanecem identificados conforme a categoria indicada no próprio documento.*
+</details>
 
-## Atualmente estudando
+<h2 align="center">▰ CURRENT MISSIONS // EM DESENVOLVIMENTO</h2>
 
-- Desenvolvimento backend com Node.js.
-- Construção e organização de APIs.
-- Banco de dados relacionais e consultas SQL.
-- Boas práticas, estruturação e manutenção de projetos.
+- [ ] Aprofundar fundamentos de Java e desenvolvimento backend.
+- [ ] Evoluir na construção e organização de APIs.
+- [ ] Praticar modelagem de dados e consultas SQL.
+- [ ] Desenvolver projetos completos, documentados e versionados.
+- [ ] Aprimorar boas práticas, testes e organização de código.
 
-## Contato
+<h2 align="center">▰ CONNECT // CONTATO</h2>
 
-- **GitHub:** [github.com/alisonrodriguesmarques-byte](https://github.com/alisonrodriguesmarques-byte)
-- **Portfólio:** [alisonrodriguesmarques-byte.github.io](https://alisonrodriguesmarques-byte.github.io)
-- **DIO:** [Perfil na Digital Innovation One](https://web.dio.me/users/alisonrodrigues_marques)
-
----
+<div align="center">
+  <a href="https://github.com/alisonrodriguesmarques-byte">
+    <img src="https://img.shields.io/badge/GitHub-alisonrodriguesmarques--byte-10152f?style=for-the-badge&logo=github&logoColor=00e5ff" alt="GitHub"/>
+  </a>
+  <a href="https://alisonrodriguesmarques-byte.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Website-10152f?style=for-the-badge&logo=googlechrome&logoColor=ff3bd4" alt="Portfolio"/>
+  </a>
+  <a href="https://web.dio.me/users/alisonrodrigues_marques">
+    <img src="https://img.shields.io/badge/DIO-Alison_Rodrigues-21113f?style=for-the-badge&logo=bookstack&logoColor=00e5ff" alt="DIO"/>
+  </a>
+</div>
 
 <div align="center">
 
-**Sempre aprendendo, construindo e evoluindo como desenvolvedor.**
+**「 Aprendendo. Construindo. Evoluindo. 」**
+
+<sub>NEON MODE // PROFILE ONLINE</sub>
 
 </div>
